@@ -1,0 +1,9 @@
+application/logs/*
+!application/logs/index.html
+application/cache/*
+!application/cache/index.html
+.env
+*.swp
+*.swo
+.DS_Store
+vendor/
